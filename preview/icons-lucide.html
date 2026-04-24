@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Iconography — Lucide</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding: 22px; background:#fff; }
+  .grid { display:grid; grid-template-columns: repeat(8, 1fr); gap: 12px; }
+  .cell { display:grid; place-items:center; gap: 6px; padding: 10px 4px; border-radius: var(--radius-md); }
+  .cell svg { width: 22px; height: 22px; color: var(--fg-primary); stroke-width: 2; }
+  .cell span { font: 500 10px/1 var(--font-mono); color: var(--fg-muted); letter-spacing: 0.02em; }
+  .note { font: 500 12px/1.4 var(--font-body); color: var(--fg-muted); margin-top: 10px;}
+  .service { display:flex; gap: 16px; margin-top: 14px; padding: 14px; border: 1px solid var(--border-default); border-radius: var(--radius-lg);}
+  .service div { display:flex; align-items:center; gap: 8px; font: 600 13px/1 var(--font-body); color: var(--fg-primary); }
+  .service svg { width: 18px; height: 18px; }
+  .spk { color: #7A0FA0; }
+  .meg { color: #0834EF; }
+  .usr { color: #B23407; }
+</style></head>
+<body>
+  <div class="grid">
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M13 5l7 7-7 7"/></svg><span>arrow-right</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M9 6l6 6-6 6"/></svg><span>chevron-right</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 9l6 6 6-6"/></svg><span>chevron-down</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M18 6L6 18M6 6l12 12"/></svg><span>x</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>menu</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg><span>play</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2l2.39 7.36H22l-6.19 4.49L18.2 21 12 16.27 5.8 21l2.39-7.15L2 9.36h7.61z"/></svg><span>star</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg><span>sparkles</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 11l18-5v12L3 13zM11 8v8M17 8v7"/></svg><span>megaphone</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>users</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 2"/></svg><span>clock</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg><span>check</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg><span>search</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>message</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/></svg><span>heart</span></div>
+    <div class="cell"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg><span>check-circle</span></div>
+  </div>
+  <div class="service">
+    <div><svg class="spk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>Transformation</div>
+    <div><svg class="meg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-5v12L3 13zM11 8v8M17 8v7"/></svg>MarComm</div>
+    <div><svg class="usr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>Team Building</div>
+  </div>
+</body></html>

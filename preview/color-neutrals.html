@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><title>Reshapers — Neutrals</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 18px; background: #fff; font-family: var(--font-body); }
+  .ramp { display:grid; grid-template-columns: repeat(10, 1fr); border-radius: var(--radius-md); overflow:hidden; box-shadow: var(--shadow-xs); height: 64px; }
+  .step { display:flex; align-items:flex-end; justify-content:flex-start; padding: 8px; font: 500 10px/1 var(--font-mono); }
+  .caption { display:grid; grid-template-columns: repeat(10, 1fr); margin-top: 8px; }
+  .caption span { font: 500 10px/1 var(--font-mono); color: var(--fg-muted); text-align: left; }
+  .row { display:flex; align-items: baseline; justify-content: space-between; margin-bottom: 12px; }
+  .name { font-family: var(--font-display); font-size: 20px; letter-spacing: -0.02em; }
+  .tag  { font: 500 11px/1 var(--font-body); color: var(--fg-muted); }
+  .uses { display:grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+  .use { border: 1px solid var(--border-default); border-radius: var(--radius-md); padding: 10px 12px; }
+  .use .k { font: 500 10px/1.2 var(--font-mono); color: var(--fg-muted); letter-spacing: 0.04em; text-transform: uppercase; }
+  .use .v { font: 500 13px/1.2 var(--font-body); color: var(--fg-primary); margin-top: 4px; }
+  .sw { display:flex; align-items:center; gap:8px; margin-top: 6px; font: 500 11px/1 var(--font-mono); color: var(--fg-secondary); }
+  .sw i { width: 14px; height: 14px; border-radius: 4px; border: 1px solid rgba(15,23,42,0.12); display:inline-block; }
+</style></head>
+<body>
+  <div class="row"><div class="name">Neutrals — ink ramp</div><div class="tag">Slate. Used for everything non-gradient.</div></div>
+  <div class="ramp">
+    <div class="step" style="background:#F8FAFC; color:#64748B">50</div>
+    <div class="step" style="background:#F1F5F9; color:#64748B">100</div>
+    <div class="step" style="background:#E2E8F0; color:#475569">200</div>
+    <div class="step" style="background:#CBD5E1; color:#334155">300</div>
+    <div class="step" style="background:#94A3B8; color:#0F172A">400</div>
+    <div class="step" style="background:#64748B; color:#fff">500</div>
+    <div class="step" style="background:#475569; color:#fff">600</div>
+    <div class="step" style="background:#334155; color:#fff">700</div>
+    <div class="step" style="background:#1E293B; color:#fff">800</div>
+    <div class="step" style="background:#0F172A; color:#fff">900</div>
+  </div>
+  <div class="uses">
+    <div class="use"><div class="k">Body copy</div><div class="v">ink-700 · #334155</div><div class="sw"><i style="background:#334155"></i>--fg-secondary</div></div>
+    <div class="use"><div class="k">Headings</div><div class="v">ink-900 · #0F172A</div><div class="sw"><i style="background:#0F172A"></i>--fg-primary</div></div>
+    <div class="use"><div class="k">Default border</div><div class="v">ink-200 · #E2E8F0</div><div class="sw"><i style="background:#E2E8F0"></i>--border-default</div></div>
+  </div>
+</body></html>

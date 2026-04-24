@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Hero — liquid gradient</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding: 0; background:#0B0B12; }
+  .hero { position: relative; height: 260px; overflow: hidden; display:grid; place-items:center; background: #2a1250; }
+  .blob { position:absolute; width: 420px; height: 420px; filter: blur(60px); border-radius: 50%; will-change: transform; }
+  .b1 { background: radial-gradient(circle, rgba(97,76,158,0.95), transparent 70%); top: -80px; left: -40px;}
+  .b2 { background: radial-gradient(circle, rgba(167,64,136,0.9), transparent 70%); bottom: -120px; right: -60px;}
+  .b3 { background: radial-gradient(circle, rgba(206,3,251,0.55), transparent 70%); bottom: -40px; left: 45%;}
+  .content { position:relative; text-align:center; z-index: 2; padding: 0 22px; }
+  .pill { display:inline-flex; align-items:center; gap: 6px; font: 600 11px/1 var(--font-body); color:#fff; background: rgba(255,255,255,0.18); padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.25); backdrop-filter: blur(10px); margin-bottom: 10px; }
+  h1 { font-family: var(--font-display); font-size: 32px; line-height: 1.05; letter-spacing: -0.02em; color:#fff; margin: 0; text-wrap: balance; max-width: 540px; }
+  h1 em { font-family: Georgia, serif; font-style: italic; font-weight: 400; }
+  .cta { margin-top: 14px; display:inline-flex; gap: 8px; background:#fff; color: var(--brand-purple); font: 600 13px/1 var(--font-body); padding: 10px 18px; border-radius: 999px;}
+</style></head>
+<body>
+  <div class="hero">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <div class="content">
+      <span class="pill">✦ 15 years of enabling transformation</span>
+      <h1>For 15 years we've helped leaders answer the questions that <em>define their future</em>.</h1>
+      <span class="cta">Ready to reshape →</span>
+    </div>
+  </div>
+</body></html>

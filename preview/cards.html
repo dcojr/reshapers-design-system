@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Marketing card</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin:0; padding: 22px; background: var(--bg-app); display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+  .card { background:#fff; border: 1px solid var(--ink-100); border-radius: var(--radius-xl); box-shadow: var(--shadow-md); overflow:hidden; transition: transform .3s var(--ease-out), box-shadow .3s; }
+  .card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+  .thumb { height: 100px; background-image: linear-gradient(135deg, rgba(97,76,158,0.35), rgba(167,64,136,0.35)), url("../assets/brand/people-grid-hero.png"); background-size: cover; background-position: center; }
+  .body { padding: 14px 16px 16px; }
+  .pill { display:inline-flex; font: 600 11px/1 var(--font-body); background: #F2EEFA; color:#4D3B85; padding: 5px 10px; border-radius: 999px; margin-bottom: 8px; letter-spacing: 0.02em;}
+  .t { font-family: var(--font-display); letter-spacing: -0.02em; color: var(--fg-primary); font-size: 18px; line-height: 1.2; margin: 0; }
+  .s { font: 400 13px/1.5 var(--font-body); color: var(--fg-secondary); margin: 6px 0 0; }
+  .link { font: 600 13px/1 var(--font-body); color: var(--brand-purple); margin-top: 10px; display:inline-flex; align-items:center; gap: 6px;}
+  .dash { background:#fff; border:1px solid var(--border-default); border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); padding: 14px 16px; }
+  .kpi { font: 700 32px/1 Georgia, serif; color: var(--fg-primary); letter-spacing: -0.02em; }
+  .kpi-label { font: 500 11px/1 var(--font-body); color: var(--fg-muted); letter-spacing: 0.08em; text-transform: uppercase; margin-top: 8px; }
+  .delta { font: 600 12px/1 var(--font-body); color: #12855E; background:#E7F6EE; padding: 4px 8px; border-radius:999px; display:inline-block; margin-top: 10px;}
+</style></head>
+<body>
+  <div class="card">
+    <div class="thumb"></div>
+    <div class="body">
+      <span class="pill">Insight</span>
+      <p class="t">Why strengths-based change travels faster.</p>
+      <p class="s">Three teams across three islands — one common pattern.</p>
+      <span class="link">Read more →</span>
+    </div>
+  </div>
+  <div class="dash">
+    <div class="kpi">92%</div>
+    <div class="kpi-label">Retreat rebook rate</div>
+    <div class="delta">+8 pts YoY</div>
+    <p class="s" style="margin-top:12px">Marketing card (left) · Dashboard card (right). Different radius, shadow, and density.</p>
+  </div>
+</body></html>

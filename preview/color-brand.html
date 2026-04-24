@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><title>Reshapers — Gradient: Brand</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 18px; background: #fff; font-family: var(--font-body); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .chip { border-radius: var(--radius-xl); height: 130px; position: relative; overflow: hidden; box-shadow: var(--shadow-md); }
+  .chip .label { position:absolute; left: 16px; bottom: 14px; color:#fff; font-family: var(--font-display); font-size: 22px; letter-spacing: -0.02em; }
+  .chip .hex { position:absolute; right: 14px; top: 12px; color: rgba(255,255,255,0.85); font: 500 11px/1 var(--font-mono); letter-spacing: 0.04em; background: rgba(255,255,255,0.12); padding: 5px 8px; border-radius: 999px; backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.25); }
+  .swatches { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .sw { border-radius: var(--radius-md); height: 60px; display:flex; align-items:center; justify-content:flex-end; padding: 0 12px; font: 500 11px/1 var(--font-mono); color:#fff; border: 1px solid rgba(15,23,42,0.06); }
+  .meta { font: 500 11px/1.4 var(--font-body); color: var(--fg-muted); letter-spacing: 0.04em; text-transform: uppercase; margin: 0 0 6px; }
+  .row { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 10px; }
+  .name { font-family: var(--font-display); font-size: 20px; color: var(--fg-primary); letter-spacing: -0.02em; }
+  .tag { font: 500 11px/1 var(--font-body); color: var(--fg-muted); }
+</style></head>
+<body>
+  <div class="grid">
+    <div>
+      <div class="row"><div class="name">Brand gradient</div><div class="tag">Default · company-wide</div></div>
+      <div class="chip" style="background: var(--grad-brand);">
+        <span class="hex">#614C9E → #A74088</span>
+        <span class="label">Purple → Rose</span>
+      </div>
+    </div>
+    <div>
+      <p class="meta">Stops</p>
+      <div class="swatches">
+        <div class="sw" style="background:#614C9E">#614C9E</div>
+        <div class="sw" style="background:#A74088">#A74088</div>
+        <div class="sw" style="background:#4D3B85; color:#fff">#4D3B85 · 700</div>
+        <div class="sw" style="background:#E2D9F4; color:#4D3B85">#E2D9F4 · 100</div>
+      </div>
+    </div>
+  </div>
+</body></html>

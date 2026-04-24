@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><title>Reshapers — Gradient: MarComm</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 18px; background: #fff; font-family: var(--font-body); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .chip { border-radius: var(--radius-xl); height: 130px; position: relative; overflow: hidden; box-shadow: var(--shadow-md); }
+  .chip .label { position:absolute; left: 16px; bottom: 14px; color:#fff; font-family: var(--font-display); font-size: 22px; letter-spacing: -0.02em; text-shadow: 0 1px 2px rgba(0,0,0,0.2); }
+  .chip .hex { position:absolute; right: 14px; top: 12px; color:#fff; font: 500 11px/1 var(--font-mono); background: rgba(0,0,0,0.25); padding: 5px 8px; border-radius: 999px; backdrop-filter: blur(8px); }
+  .swatches { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .sw { border-radius: var(--radius-md); height: 60px; display:flex; align-items:center; justify-content:flex-end; padding: 0 12px; font: 500 11px/1 var(--font-mono); color:#fff; border: 1px solid rgba(15,23,42,0.06); }
+  .meta { font: 500 11px/1.4 var(--font-body); color: var(--fg-muted); letter-spacing: 0.04em; text-transform: uppercase; margin: 0 0 6px; }
+  .row { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 10px; }
+  .name { font-family: var(--font-display); font-size: 20px; color: var(--fg-primary); letter-spacing: -0.02em; }
+  .tag { font: 500 11px/1 var(--font-body); color: var(--fg-muted); }
+</style></head>
+<body>
+  <div class="grid">
+    <div>
+      <div class="row"><div class="name">Marketing &amp; Communications</div><div class="tag">Brand · Content · Comms</div></div>
+      <div class="chip" style="background: var(--grad-marcomm);">
+        <span class="hex">#0834EF → #5BC645</span>
+        <span class="label">Blue → Green</span>
+      </div>
+    </div>
+    <div>
+      <p class="meta">Stops</p>
+      <div class="swatches">
+        <div class="sw" style="background:#0834EF">#0834EF</div>
+        <div class="sw" style="background:#5BC645; color:#073">#5BC645</div>
+        <div class="sw" style="background:#E6EBFE; color:#0834EF">#E6EBFE · tint</div>
+        <div class="sw" style="background:#EAF8E6; color:#2F7D1F">#EAF8E6 · tint</div>
+      </div>
+    </div>
+  </div>
+</body></html>

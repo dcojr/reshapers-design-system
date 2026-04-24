@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><title>Reshapers — Gradient: Team Building</title>
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  body { margin: 0; padding: 18px; background: #fff; font-family: var(--font-body); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .chip { border-radius: var(--radius-xl); height: 130px; position: relative; overflow: hidden; box-shadow: var(--shadow-md); }
+  .chip .label { position:absolute; left: 16px; bottom: 14px; color:#1a0b00; font-family: var(--font-display); font-size: 22px; letter-spacing: -0.02em; }
+  .chip .hex { position:absolute; right: 14px; top: 12px; color:#1a0b00; font: 500 11px/1 var(--font-mono); background: rgba(255,255,255,0.5); padding: 5px 8px; border-radius: 999px; backdrop-filter: blur(8px); }
+  .swatches { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .sw { border-radius: var(--radius-md); height: 60px; display:flex; align-items:center; justify-content:flex-end; padding: 0 12px; font: 500 11px/1 var(--font-mono); border: 1px solid rgba(15,23,42,0.06); }
+  .meta { font: 500 11px/1.4 var(--font-body); color: var(--fg-muted); letter-spacing: 0.04em; text-transform: uppercase; margin: 0 0 6px; }
+  .row { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 10px; }
+  .name { font-family: var(--font-display); font-size: 20px; color: var(--fg-primary); letter-spacing: -0.02em; }
+  .tag { font: 500 11px/1 var(--font-body); color: var(--fg-muted); }
+</style></head>
+<body>
+  <div class="grid">
+    <div>
+      <div class="row"><div class="name">Team Building</div><div class="tag">Retreats · Catalyst</div></div>
+      <div class="chip" style="background: var(--grad-teambuilding);">
+        <span class="hex">#FFE002 → #FF4F03</span>
+        <span class="label">Yellow → Red-orange</span>
+      </div>
+    </div>
+    <div>
+      <p class="meta">Stops</p>
+      <div class="swatches">
+        <div class="sw" style="background:#FFE002; color:#3a2700">#FFE002</div>
+        <div class="sw" style="background:#FF4F03; color:#fff">#FF4F03</div>
+        <div class="sw" style="background:#FFF7CC; color:#7a5800">#FFF7CC · tint</div>
+        <div class="sw" style="background:#FFE4D6; color:#B23407">#FFE4D6 · tint</div>
+      </div>
+    </div>
+  </div>
+</body></html>
