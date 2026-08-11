@@ -1,0 +1,15 @@
+{
+  "name": "social-quote",
+  "version": "1.0.0",
+  "description": "Renders the \"Quote on paper\" card from `templates/social-quote/SocialQuote.dc.html` to a 1080x1350 JPG, pixel-matched to the design system (Caveat quote, Space Mono byline, orange accent, headshot signature chip). No job-title/eyebrow line and no footer URLs — just the quote and the signature, per Daniel's latest revision.",
+  "main": "render.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.62.1"
+  }
+}
